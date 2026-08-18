@@ -1,0 +1,2 @@
+{"id":"game-demo-001","source":"synthetic-catalog","title":"Pipeline Quest","url":"https://example.invalid/games/game-demo-001","collected_at":"2026-08-19T00:00:00Z","status":"validated","genres":["strategy","simulation"]}
+{"id":"game-demo-002","source":"synthetic-catalog","title":"Crawler Lab","url":"https://example.invalid/games/game-demo-002","collected_at":"2026-08-19T00:01:00Z","status":"exported","genres":["puzzle"]}

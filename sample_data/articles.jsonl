@@ -1,0 +1,2 @@
+{"id":"article-demo-001","source":"synthetic-news","title":"Example Article About Data Quality","url":"https://example.invalid/articles/article-demo-001","collected_at":"2026-08-19T00:00:00Z","status":"validated","score":0.97}
+{"id":"article-demo-002","source":"synthetic-news","title":"Example Article About Pipeline Design","url":"https://example.invalid/articles/article-demo-002","collected_at":"2026-08-19T00:01:00Z","status":"exported","score":0.91}

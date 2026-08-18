@@ -1,0 +1,2 @@
+{"id":"book-demo-001","source":"synthetic-catalog","title":"A Practical Guide to Data Pipelines","url":"https://example.invalid/books/book-demo-001","collected_at":"2026-08-19T00:00:00Z","status":"validated","category":"technology"}
+{"id":"book-demo-002","source":"synthetic-catalog","title":"Testing Reliable Crawlers","url":"https://example.invalid/books/book-demo-002","collected_at":"2026-08-19T00:01:00Z","status":"exported","category":"software"}
